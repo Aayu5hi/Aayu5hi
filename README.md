@@ -1,6 +1,10 @@
 ## Hi there
 
-## Most Used Languages
+## My GitHub Contributions
+
+![3D Contributions](./profile-3d-contrib/profile-night-rainbow.svg)
+
+### Most Used Languages
 
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Aayu5hi&layout=compact&theme=dark&langs_count=8)
 <!--
