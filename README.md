@@ -25,6 +25,7 @@
 - Custom OS
 - Integrated CN via telemetry
 - Sessions in JS
+- Done with indie game development projects
 <!-- 
 **Aayu5hi/Aayu5hi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 Here are some ideas to get you started:
