@@ -19,6 +19,10 @@
   <img alt="github contribution snake" src="https://raw.githubusercontent.com/Aayu5hi/Aayu5hi/output/github-snake.svg" />
 </picture>
 </p>
+**Currently working on:**
+-Custom OS
+-Integrated CN via telemetry
+-Sessions in JS
 <!-- 
 **Aayu5hi/Aayu5hi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 Here are some ideas to get you started:
