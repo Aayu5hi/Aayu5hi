@@ -28,6 +28,7 @@
 - Done with indie game development projects
 
 $ whoami
+
 AI/ML Developer
 
 $ cat interests.txt
