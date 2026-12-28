@@ -31,4 +31,7 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 project deets
+os
+nav sys
+etc
 -->
